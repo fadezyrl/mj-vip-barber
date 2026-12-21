@@ -64,7 +64,7 @@
 
 .g10 {
   grid-column: 9 / 13;
-  grid-row: 13 / 17;
+  grid-row: 13 / 20;
 }
 
 @media (max-width: 720px) {
@@ -128,7 +128,7 @@
 
   .g10 {
     grid-column: 1 / 13;
-    grid-row: 22 / 26;
+    grid-row: 22 / 30;
   }
 }
 

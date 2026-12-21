@@ -35,6 +35,9 @@ export const Gallery = (): React.JSX.Element => {
             variant="gallery"
             className={SLOT_CLASSES[index] ?? ""}
             sizes="(max-width: 720px) 90vw, 40vw"
+            objectPosition={
+              "objectPosition" in image ? image.objectPosition : "center"
+            }
           />
         ))}
       </div>

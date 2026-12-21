@@ -1,5 +1,6 @@
 "use client";
 
+import { BrandLogo } from "@/components/BrandLogo/BrandLogo";
 import { WhatsAppLink } from "@/components/WhatsAppLink/WhatsAppLink";
 import { useLocale } from "@/context/LocaleContext";
 import { SITE_CONFIG } from "@/lib/site-config";
@@ -12,7 +13,14 @@ export const Footer = (): React.JSX.Element => {
 
   return (
     <footer className={styles.footer}>
-      <div className={styles.logo}>{footer.logo}</div>
+      <a className={styles.logo} href="#top" aria-label={footer.logo}>
+        <BrandLogo
+          label={footer.logo}
+          place={footer.place}
+          tone="dark"
+          size="footer"
+        />
+      </a>
       <ul className={styles.list}>
         <li>
           <a href="#about">{footer.about}</a>

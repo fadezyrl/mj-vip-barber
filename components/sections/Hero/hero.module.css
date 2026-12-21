@@ -95,7 +95,7 @@
 
 @media (max-width: 640px) {
   .hero {
-    padding: 88px var(--pad) 36px;
+    padding: 112px var(--pad) 36px;
     min-height: 100svh;
   }
 

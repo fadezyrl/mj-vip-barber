@@ -11,17 +11,24 @@
   .footer {
     padding: 40px var(--pad) calc(110px + env(safe-area-inset-bottom, 0px));
     flex-direction: column;
+    align-items: center;
     gap: 20px;
+    text-align: center;
+  }
+
+  .logo {
+    justify-content: center;
   }
 
   .list {
     gap: 16px 20px;
+    justify-content: center;
   }
 }
 
 .logo {
-  font-family: var(--serif);
-  font-size: 26px;
+  display: inline-flex;
+  align-items: center;
 }
 
 .list {

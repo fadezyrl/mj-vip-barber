@@ -12,6 +12,7 @@ type PhotoSlotProps = {
   variant?: "default" | "light" | "gallery";
   priority?: boolean;
   sizes?: string;
+  objectPosition?: string;
 };
 
 export const PhotoSlot = ({
@@ -21,6 +22,7 @@ export const PhotoSlot = ({
   variant = "default",
   priority = false,
   sizes = "(max-width: 820px) 100vw, 50vw",
+  objectPosition = "center",
 }: PhotoSlotProps): React.JSX.Element => {
   const ref = useRef<HTMLElement>(null);
 
@@ -73,6 +75,7 @@ export const PhotoSlot = ({
         priority={priority}
         sizes={sizes}
         className={styles.image}
+        style={{ objectPosition }}
       />
     </figure>
   );

@@ -11,12 +11,25 @@
   color: var(--ivory);
   font-size: 14px;
   letter-spacing: 0.06em;
+  transform: translateY(0);
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.hidden {
+  transform: translateY(-110%);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav {
+    transition: none;
+  }
 }
 
 .logo {
-  font-family: var(--serif);
-  font-size: 18px;
-  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 0;
 }
 
 .list {
@@ -49,7 +62,17 @@
 }
 
 @media (max-width: 720px) {
+  .nav {
+    justify-content: center;
+    padding-top: calc(16px + env(safe-area-inset-top, 0px));
+    padding-bottom: 16px;
+  }
+
   .list {
     display: none;
+  }
+
+  .logo {
+    justify-content: center;
   }
 }

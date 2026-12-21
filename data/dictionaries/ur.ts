@@ -8,6 +8,7 @@ export const ur: Dictionary = {
   },
   nav: {
     logo: "ایم جے وی آئی پی باربر",
+    place: "دار البیضاء",
     about: "باربر",
     services: "خدمات",
     craft: "ہنر",
@@ -81,6 +82,7 @@ export const ur: Dictionary = {
   },
   footer: {
     logo: "ایم جے وی آئی پی باربر",
+    place: "دار البیضاء",
     about: "باربر",
     services: "خدمات",
     craft: "ہنر",

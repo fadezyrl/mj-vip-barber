@@ -7,6 +7,7 @@ export type Dictionary = {
   };
   nav: {
     logo: string;
+    place: string;
     about: string;
     services: string;
     craft: string;
@@ -62,6 +63,7 @@ export type Dictionary = {
   };
   footer: {
     logo: string;
+    place: string;
     about: string;
     services: string;
     craft: string;

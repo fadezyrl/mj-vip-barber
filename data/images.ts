@@ -97,6 +97,7 @@ export const SITE_IMAGES = {
         EN: "MJ with a happy client",
         UR: "ایم جے خوش کلائنٹ کے ساتھ",
       },
+      objectPosition: "center top",
     },
   ],
 } as const;

@@ -8,6 +8,7 @@ export const en: Dictionary = {
   },
   nav: {
     logo: "MJ VIP Barber",
+    place: "Casablanca",
     about: "The Barber",
     services: "Services",
     craft: "The Craft",
@@ -81,6 +82,7 @@ export const en: Dictionary = {
   },
   footer: {
     logo: "MJ VIP Barber",
+    place: "Casablanca",
     about: "The Barber",
     services: "Services",
     craft: "The Craft",
