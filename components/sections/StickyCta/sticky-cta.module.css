@@ -1,0 +1,21 @@
+.sticky {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .sticky {
+    display: block;
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    z-index: 9;
+    background: var(--champ);
+    color: var(--char);
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    font-weight: 500;
+  }
+}

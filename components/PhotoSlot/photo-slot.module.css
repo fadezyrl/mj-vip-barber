@@ -1,0 +1,63 @@
+.ph {
+  position: relative;
+  overflow: hidden;
+  background: #4a5244;
+  display: flex;
+  align-items: flex-end;
+  padding: 14px;
+  color: rgba(240, 237, 228, 0.55);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.light {
+  background: #dcd7c9;
+  color: rgba(36, 36, 33, 0.5);
+}
+
+.gallery {
+  background: #3b3d37;
+  padding: 12px;
+}
+
+.image {
+  object-fit: cover;
+  z-index: 1;
+  transition: transform 1.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.gallery:hover .image {
+  transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image {
+    transition: none;
+  }
+
+  .gallery:hover .image {
+    transform: none;
+  }
+}
+
+.ph::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--olive);
+  transform-origin: top;
+  transition: transform 1.2s cubic-bezier(0.7, 0, 0.2, 1);
+  z-index: 2;
+  display: block;
+}
+
+.in::after {
+  transform: scaleY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ph::after {
+    display: none !important;
+  }
+}

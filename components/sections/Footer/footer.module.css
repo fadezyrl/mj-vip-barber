@@ -1,0 +1,40 @@
+.footer {
+  padding: 56px var(--pad) 120px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 28px;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding: 40px var(--pad) calc(110px + env(safe-area-inset-bottom, 0px));
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .list {
+    gap: 16px 20px;
+  }
+}
+
+.logo {
+  font-family: var(--serif);
+  font-size: 26px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+.copy {
+  width: 100%;
+  opacity: 0.55;
+  font-size: 13px;
+}

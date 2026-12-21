@@ -1,0 +1,10 @@
+export { About } from "@/components/sections/About/About";
+export { Book } from "@/components/sections/Book/Book";
+export { Footer } from "@/components/sections/Footer/Footer";
+export { Gallery } from "@/components/sections/Gallery/Gallery";
+export { Hero } from "@/components/sections/Hero/Hero";
+export { Nav } from "@/components/sections/Nav/Nav";
+export { Quote } from "@/components/sections/Quote/Quote";
+export { Services } from "@/components/sections/Services/Services";
+export { StickyCta } from "@/components/sections/StickyCta/StickyCta";
+export { Vip } from "@/components/sections/Vip/Vip";
