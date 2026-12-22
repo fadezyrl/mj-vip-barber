@@ -8,3 +8,4 @@ export { Quote } from "@/components/sections/Quote/Quote";
 export { Services } from "@/components/sections/Services/Services";
 export { StickyCta } from "@/components/sections/StickyCta/StickyCta";
 export { Vip } from "@/components/sections/Vip/Vip";
+export { Workplace } from "@/components/sections/Workplace/Workplace";

@@ -70,6 +70,9 @@ export const Nav = (): React.JSX.Element => {
           <a href="#about">{nav.about}</a>
         </li>
         <li>
+          <a href="#workplace">{nav.workplace}</a>
+        </li>
+        <li>
           <a href="#services">{nav.services}</a>
         </li>
         <li>

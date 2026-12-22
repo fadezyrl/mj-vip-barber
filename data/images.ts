@@ -2,8 +2,8 @@ export const SITE_IMAGES = {
   hero: {
     src: "/assets/hero.jpg",
     alt: {
-      EN: "MJ cutting hair in the shop",
-      UR: "ایم جے شاپ میں بال کاٹتے ہوئے",
+      EN: "MJ cutting hair in the chair",
+      UR: "ایم جے کرسی میں بال کاٹتے ہوئے",
     },
   },
   about: {
@@ -14,17 +14,43 @@ export const SITE_IMAGES = {
     },
   },
   aboutDetail: {
-    src: "/assets/about-detail.jpg",
+    src: "/assets/mj-identity.jpg",
     alt: {
-      EN: "MJ in the barbershop",
-      UR: "ایم جے باربر شاپ میں",
+      EN: "MJ in the studio mirror, wearing his MJ BARBER shirt",
+      UR: "ایم جے اسٹوڈیو آئینے میں، ایم جے باربر شرٹ پہنے ہوئے",
     },
+    objectPosition: "50% 46%",
   },
   vip: {
     src: "/assets/vip.jpg",
     alt: {
-      EN: "VIP styling session in the chair",
-      UR: "کرسی میں وی آئی پی اسٹائلنگ سیشن",
+      EN: "MJ finishing a cut in the chair",
+      UR: "ایم جے کرسی میں کٹ مکمل کرتے ہوئے",
+    },
+  },
+  workplace: {
+    work: {
+      src: "/assets/fidni-work.jpg",
+      alt: {
+        EN: "MJ cutting a client's hair at FIDNI CULTURE",
+        UR: "ایم جے فیڈنی کلچر میں کلائنٹ کے بال کاٹتے ہوئے",
+      },
+      objectPosition: "62% 42%",
+    },
+    interior: {
+      src: "/assets/fidni-interior.jpg",
+      alt: {
+        EN: "The FIDNI CULTURE studio in Casablanca",
+        UR: "دار البیضاء میں فیڈنی کلچر اسٹوڈیو",
+      },
+    },
+    video: {
+      src: "/assets/fidni-cut.mp4",
+      poster: "/assets/fidni-work.jpg",
+      alt: {
+        EN: "MJ cutting hair at FIDNI CULTURE",
+        UR: "ایم جے فیڈنی کلچر میں بال کاٹتے ہوئے",
+      },
     },
   },
   gallery: [
@@ -52,8 +78,8 @@ export const SITE_IMAGES = {
     {
       src: "/assets/gallery-4.jpg",
       alt: {
-        EN: "Client in the chair with styled waves",
-        UR: "کرسی میں لہردار بالوں والا کلائنٹ",
+        EN: "Client in the chair with styled hair",
+        UR: "کرسی میں اسٹائل کیے گئے بالوں والا کلائنٹ",
       },
     },
     {
@@ -73,31 +99,9 @@ export const SITE_IMAGES = {
     {
       src: "/assets/gallery-7.jpg",
       alt: {
-        EN: "Client celebrating a fresh cut",
-        UR: "تازہ کٹ پر کلائنٹ کی خوشی",
+        EN: "MJ with a client after a fresh cut",
+        UR: "تازہ کٹ کے بعد ایم جے کلائنٹ کے ساتھ",
       },
-    },
-    {
-      src: "/assets/team.jpg",
-      alt: {
-        EN: "MJ VIP Barber team in the shop",
-        UR: "ایم جے وی آئی پی باربر ٹیم",
-      },
-    },
-    {
-      src: "/assets/group.jpg",
-      alt: {
-        EN: "Friends gathered after grooming",
-        UR: "گرومنگ کے بعد دوستوں کا گروپ",
-      },
-    },
-    {
-      src: "/assets/mj-client.jpg",
-      alt: {
-        EN: "MJ with a happy client",
-        UR: "ایم جے خوش کلائنٹ کے ساتھ",
-      },
-      objectPosition: "center top",
     },
   ],
 } as const;

@@ -14,9 +14,6 @@ const SLOT_CLASSES = [
   styles.g5,
   styles.g6,
   styles.g7,
-  styles.g8,
-  styles.g9,
-  styles.g10,
 ] as const;
 
 export const Gallery = (): React.JSX.Element => {
@@ -35,9 +32,6 @@ export const Gallery = (): React.JSX.Element => {
             variant="gallery"
             className={SLOT_CLASSES[index] ?? ""}
             sizes="(max-width: 720px) 90vw, 40vw"
-            objectPosition={
-              "objectPosition" in image ? image.objectPosition : "center"
-            }
           />
         ))}
       </div>

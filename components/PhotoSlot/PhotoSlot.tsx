@@ -47,7 +47,7 @@ export const PhotoSlot = ({
           }
         });
       },
-      { threshold: 0.15 },
+      { threshold: 0.01 },
     );
 
     observer.observe(node);
@@ -72,7 +72,8 @@ export const PhotoSlot = ({
         src={src}
         alt={alt}
         fill
-        priority={priority}
+        preload={priority}
+        fetchPriority={priority ? "high" : undefined}
         sizes={sizes}
         className={styles.image}
         style={{ objectPosition }}

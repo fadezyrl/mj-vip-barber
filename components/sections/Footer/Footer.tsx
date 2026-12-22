@@ -26,6 +26,9 @@ export const Footer = (): React.JSX.Element => {
           <a href="#about">{footer.about}</a>
         </li>
         <li>
+          <a href="#workplace">{footer.workplace}</a>
+        </li>
+        <li>
           <a href="#services">{footer.services}</a>
         </li>
         <li>

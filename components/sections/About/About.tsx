@@ -36,6 +36,7 @@ export const About = (): React.JSX.Element => {
         variant="light"
         className={styles.small}
         sizes="(max-width: 820px) 46vw, 16vw"
+        objectPosition={SITE_IMAGES.aboutDetail.objectPosition}
       />
     </section>
   );

@@ -9,6 +9,7 @@ export type Dictionary = {
     logo: string;
     place: string;
     about: string;
+    workplace: string;
     services: string;
     craft: string;
     reserve: string;
@@ -28,6 +29,13 @@ export type Dictionary = {
     titleLine3: string;
     p1: string;
     p2: string;
+  };
+  workplace: {
+    eyebrow: string;
+    title: string;
+    body: string;
+    note: string;
+    cta: string;
   };
   services: {
     title: string;
@@ -65,6 +73,7 @@ export type Dictionary = {
     logo: string;
     place: string;
     about: string;
+    workplace: string;
     services: string;
     craft: string;
     instagram: string;

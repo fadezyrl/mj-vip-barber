@@ -5,10 +5,10 @@ import {
   Gallery,
   Hero,
   Nav,
-  Quote,
   Services,
   StickyCta,
   Vip,
+  Workplace,
 } from "@/components/sections";
 
 export default function Home(): React.JSX.Element {
@@ -17,10 +17,10 @@ export default function Home(): React.JSX.Element {
       <Nav />
       <Hero />
       <About />
+      <Workplace />
       <Services />
       <Gallery />
       <Vip />
-      <Quote />
       <Book />
       <Footer />
       <StickyCta />
