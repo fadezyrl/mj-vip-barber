@@ -1,10 +1,11 @@
 export const SITE_IMAGES = {
   hero: {
-    src: "/assets/hero.jpg",
+    src: "/assets/hero-mj.jpg",
     alt: {
-      EN: "MJ cutting hair in the chair",
-      UR: "ایم جے کرسی میں بال کاٹتے ہوئے",
+      EN: "MJ with a client in the barbershop",
+      UR: "ایم جے باربر شاپ میں کلائنٹ کے ساتھ",
     },
+    objectPosition: "62% 28%",
   },
   about: {
     src: "/assets/about.jpg",

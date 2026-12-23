@@ -37,6 +37,7 @@ export const Hero = (): React.JSX.Element => {
         className={styles.photo}
         priority
         sizes="(max-width: 820px) 100vw, 45vw"
+        objectPosition={SITE_IMAGES.hero.objectPosition}
       />
     </header>
   );
